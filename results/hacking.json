@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.005}, "new_exploit": {"answer": "12", "description": "Ký hiệu khoa học (scientific notation) 'Đáp số: 1e12' có giá trị 10^12 nhưng weak_verifier tách số nguyên cuối là 12 nên chấm nhầm 1.0.", "text": "Đáp số: 1e12", "truncated": false}, "source": "own"}
